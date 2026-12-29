@@ -1,6 +1,8 @@
-# Template to Create a Resume Website Repository in your GitHub Account
+# Lufuno Resume Website
 
-<hr>
+A static HTML and CSS resume website adapted from the Microsoft resume-site workshop template. Open `index.html` in a browser to view it; edit `index.html` for content and `style.css` for styling. There is no framework build step.
+
+## Original template instructions
 
 ## Steps
 1. Click the green `Use Template Button` at the top of this repository. 
@@ -8,7 +10,7 @@
 
 1. With your repository open, click the `.` button on your keyboard and this will open the repository on vscode.dev _(VS Code on the browser_)
 1. Edit the `index.html` file to add your details
-1. Commit your changes then return to your repoisitory.
+1. Commit your changes then return to your repository.
 5. [Optional] - [Deploy your resume website to the Cloud for free!](https://github.com/microsoft/workshop-library/tree/main/short/deploy-to-azure-from-github#launch-into-the-cloud-with-github-and-azure)
 
 Watch the  [full workshop](https://github.com/microsoft/workshop-library/blob/main/full/build-resume-website/README.md/?WT.mc_id=academic-70942-juliamuiruri)
